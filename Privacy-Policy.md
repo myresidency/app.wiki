@@ -1,15 +1,17 @@
 # Privacy Policy
 
-**Effective Date**: December 23, 2025  
-**Version**: 1.0
+**Effective Date**: December 24, 2025  
+**Version**: 1.1
 
 ## 1. Introduction
 
 Welcome to My Residency. We respect your privacy and are committed to protecting your personal data. This privacy policy explains how we collect, use, and safeguard your information when you use our mobile application.
 
+We do not collect any personal data from you. All information you provide is stored locally on your device and remains fully under your control. You can remove or delete this data at any time.
+
 ## 2. Information We Collect
 
-We collect and process the following types of information:
+The app allows you to store and manage the following types of information locally on your device:
 
 ### Personal Information
 - Name, contact details, nationality, and residency information you provide during setup
@@ -36,7 +38,7 @@ We collect and process the following types of information:
 
 ## 3. How We Use Your Information
 
-We use your information to:
+The app uses your locally stored information to:
 
 - Provide and maintain our residency tracking services
 - Send you important notifications and reminders
@@ -80,7 +82,7 @@ Our app may integrate with third-party services for:
 - **Platform Services**: Android/iOS platform services for notifications
 - **Analytics**: Anonymized usage analytics to improve the app
 
-We do not share your personal information with third parties for marketing purposes.
+We do not share your personal information with third parties for marketing purposes. Any data shared with third parties is only through your explicit choice for backups or integrations you enable.
 
 ## 8. Children's Privacy
 
@@ -134,6 +136,6 @@ If you are a California resident, you have rights under CCPA:
 
 ---
 
-**Last Updated**: December 23, 2025  
-**Version**: 1.0  
-**Effective Date**: December 23, 2025
+**Last Updated**: December 24, 2025  
+**Version**: 1.1  
+**Effective Date**: December 24, 2025
