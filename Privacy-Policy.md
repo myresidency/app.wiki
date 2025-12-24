@@ -86,7 +86,7 @@ We do not share your personal information with third parties for marketing purpo
 
 ## 8. Children's Privacy
 
-Our app is not intended for users under the age of 18. We do not knowingly collect personal information from children.
+Our app does not collect any personal information from any users, including children. It can be used by anyone interested in residency tracking.
 
 ## 9. Changes to This Policy
 
