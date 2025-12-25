@@ -10,7 +10,7 @@ Your privacy and data security are our top priorities. MyResidency is designed w
 
 ### All Data Stays on Your Device
 
-**Key Principle:** Your data never leaves your device unless you explicitly choose to back it up.
+**Key Principle:** Your data never leaves your device unless you explicitly export or share a backup file.
 
 - ✅ **Personal information** stored locally
 - ✅ **Documents metadata** on your device
@@ -41,7 +41,7 @@ Your data benefits from:
 When you create backups:
 - ✅ **Encrypted files** - Backups are encrypted
 - ✅ **Password protection** - Optional additional encryption
-- ✅ **Your control** - You choose where to store backups
+- ✅ **Your control** - You choose where to store or share backups
 
 ### No External Servers
 
@@ -50,7 +50,7 @@ When you create backups:
 - **No third-party analytics** with personal data
 - **No tracking** of user behavior
 
-## 📊 What Data We Process
+## 📊 What Data Is Stored Locally
 
 ### Stored Locally on Your Device
 
@@ -66,19 +66,20 @@ When you create backups:
 
 **Access:** Only you, on your device
 
-#### 2. Document Metadata
+#### 2. Document Data
 **What:**
 - Document titles
 - Categories
 - Upload dates
 - Expiration dates
 - File paths (local)
+- The document files you upload (stored locally in app storage)
 
 **Why:** To help you track required documents
 
 **Access:** Only you, on your device
 
-**Note:** We do NOT store actual document files
+**Note:** Document files stay on your device and are not transmitted.
 
 #### 3. Travel Information
 **What:**
@@ -102,19 +103,8 @@ When you create backups:
 
 **Access:** Only you, on your device
 
-#### 5. App Usage (Anonymized)
-**What:**
-- Feature usage patterns (if analytics enabled)
-- Crash reports (anonymized)
-- Performance metrics
+### NOT Collected or Transmitted
 
-**Why:** To improve the app
-
-**Access:** Anonymized, no personal identifiers
-
-### NOT Stored or Collected
-
-- ❌ Actual document files
 - ❌ Passwords or PINs
 - ❌ Financial information
 - ❌ Passport/ID numbers
@@ -129,14 +119,14 @@ When you create backups:
 Only these features need internet:
 
 1. **News Feed** (Info tab)
-   - Fetches RSS feeds from government sources
-   - No personal data sent
-   - Can be disabled
+    - Fetches RSS feeds from government sources
+    - No personal data sent
+    - Can be disabled
 
 2. **GitHub Support** (Settings)
-   - Opens browser to GitHub
-   - Standard HTTPS
-   - GitHub's privacy policy applies
+    - Opens browser to GitHub
+    - Standard HTTPS
+    - GitHub's privacy policy applies
 
 ### Offline Functionality
 
@@ -155,28 +145,12 @@ Core features work offline:
 1. You choose to create backup
 2. App creates encrypted file
 3. You save it to:
-   - Device storage
-   - SD card
-   - USB drive
-   - Your choice!
+    - Device storage
+    - SD card
+    - USB drive
+    - Your choice!
 
 **Privacy:** 100% under your control
-
-### Cloud Backups (Optional)
-
-**If you enable:**
-1. You choose cloud provider
-2. Backup encrypted before upload
-3. Stored in your account
-4. Subject to provider's privacy policy
-
-**Supported:**
-- Google Drive
-- iCloud
-- Dropbox
-- OneDrive
-
-**Your Responsibility:** Review your cloud provider's privacy policy
 
 ## 🔍 Third-Party Services
 
@@ -193,8 +167,8 @@ Core features work offline:
 **Privacy Policy:** [GitHub Privacy](https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement)
 
 #### 3. Platform Services
-**Purpose:** Notifications (Android/iOS)  
-**Data Shared:** Minimal (notification tokens)  
+**Purpose:** Local device notifications  
+**Data Shared:** None (on-device scheduling)  
 **Privacy Policy:** [Android](https://policies.google.com/privacy) | [iOS](https://www.apple.com/legal/privacy/)
 
 ### What We DON'T Use
@@ -236,7 +210,7 @@ MyResidency is GDPR compliant:
 California residents have rights:
 
 #### Right to Know
-- This page and Privacy Policy explain data collection
+- This page and Privacy Policy explain local data storage
 - Request: See Privacy Policy in app
 
 #### Right to Delete
@@ -337,9 +311,9 @@ Continued use = acceptance of updated policy
 
 ### Document Storage
 
-- 📷 Don't store sensitive docs in the app
-- ☁️ Use encrypted cloud storage for actual files
-- 📝 Track metadata in MyResidency
+- 📷 Store sensitive files only if your device is secured
+- 🔒 Use device encryption and strong screen lock
+- 📤 Export or share backups only when needed
 
 ### Sharing Information
 
@@ -352,44 +326,41 @@ Continued use = acceptance of updated policy
 ### Our Principles
 
 1. **Data Minimization**
-   - Collect only what's needed
-   - Delete what's no longer necessary
+    - Store only what's needed
+    - Delete what's no longer necessary
 
 2. **Local-First**
-   - Process data on device
-   - Avoid unnecessary transmission
+    - Process data on device
+    - Avoid unnecessary transmission
 
 3. **User Control**
-   - You decide what to track
-   - You control backups
-   - You can delete anytime
+    - You decide what to track
+    - You control backups
+    - You can delete anytime
 
 4. **Transparency**
-   - Clear about what we do
-   - Open about limitations
-   - Honest about third parties
+    - Clear about what we do
+    - Open about limitations
+    - Honest about third parties
 
 5. **Security**
-   - Use platform security
-   - Encrypt backups
-   - Regular security reviews
+    - Use platform security
+    - Encrypt backups
+    - Regular security reviews
 
 ## 📚 Additional Resources
 
-- [Full Privacy Policy](https://github.com/myresidency/app/blob/main/PRIVACY.md)
-- [Terms of Service](https://github.com/myresidency/app/blob/main/TERMS.md)
-- [Security Policy](https://github.com/myresidency/app/blob/main/SECURITY.md)
+- [Full Privacy Policy](./Privacy-Policy)
+- [Terms of Service](./Terms-of-Service)
 - [FAQ](./FAQ)
 
 ## 🆘 Questions?
 
 - **General Privacy:** [GitHub Discussions](https://github.com/myresidency/app/discussions)
 - **Privacy Concerns:** [Privacy Issue](https://github.com/myresidency/app/issues/new?labels=privacy)
-- **Security Vulnerabilities:** See [Security Policy](https://github.com/myresidency/app/blob/main/SECURITY.md)
 
 ---
 
 **Your Privacy, Your Control** 🔒
 
 We believe in privacy by default, not privacy by policy. Your data belongs to you, stays with you, and is controlled by you.
-
