@@ -350,16 +350,14 @@ Continued use = acceptance of updated policy
 
 ## 📚 Additional Resources
 
-- [Full Privacy Policy](https://github.com/myresidency/app/blob/main/PRIVACY.md)
-- [Terms of Service](https://github.com/myresidency/app/blob/main/TERMS.md)
-- [Security Policy](https://github.com/myresidency/app/blob/main/SECURITY.md)
+- [Full Privacy Policy](./PRIVACY.md)
+- [Terms of Service](./TERMS)
 - [FAQ](./FAQ)
 
 ## 🆘 Questions?
 
 - **General Privacy:** [GitHub Discussions](https://github.com/myresidency/app/discussions)
 - **Privacy Concerns:** [Privacy Issue](https://github.com/myresidency/app/issues/new?labels=privacy)
-- **Security Vulnerabilities:** See [Security Policy](https://github.com/myresidency/app/blob/main/SECURITY.md)
 
 ---
 
