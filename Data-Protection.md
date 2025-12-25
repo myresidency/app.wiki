@@ -119,14 +119,14 @@ When you create backups:
 Only these features need internet:
 
 1. **News Feed** (Info tab)
-   - Fetches RSS feeds from government sources
-   - No personal data sent
-   - Can be disabled
+    - Fetches RSS feeds from government sources
+    - No personal data sent
+    - Can be disabled
 
 2. **GitHub Support** (Settings)
-   - Opens browser to GitHub
-   - Standard HTTPS
-   - GitHub's privacy policy applies
+    - Opens browser to GitHub
+    - Standard HTTPS
+    - GitHub's privacy policy applies
 
 ### Offline Functionality
 
@@ -145,10 +145,10 @@ Core features work offline:
 1. You choose to create backup
 2. App creates encrypted file
 3. You save it to:
-   - Device storage
-   - SD card
-   - USB drive
-   - Your choice!
+    - Device storage
+    - SD card
+    - USB drive
+    - Your choice!
 
 **Privacy:** 100% under your control
 
@@ -326,32 +326,32 @@ Continued use = acceptance of updated policy
 ### Our Principles
 
 1. **Data Minimization**
-   - Store only what's needed
-   - Delete what's no longer necessary
+    - Store only what's needed
+    - Delete what's no longer necessary
 
 2. **Local-First**
-   - Process data on device
-   - Avoid unnecessary transmission
+    - Process data on device
+    - Avoid unnecessary transmission
 
 3. **User Control**
-   - You decide what to track
-   - You control backups
-   - You can delete anytime
+    - You decide what to track
+    - You control backups
+    - You can delete anytime
 
 4. **Transparency**
-   - Clear about what we do
-   - Open about limitations
-   - Honest about third parties
+    - Clear about what we do
+    - Open about limitations
+    - Honest about third parties
 
 5. **Security**
-   - Use platform security
-   - Encrypt backups
-   - Regular security reviews
+    - Use platform security
+    - Encrypt backups
+    - Regular security reviews
 
 ## 📚 Additional Resources
 
-- [Full Privacy Policy](./PRIVACY.md)
-- [Terms of Service](./TERMS)
+- [Full Privacy Policy](./Privacy-Policy)
+- [Terms of Service](./Terms-of-Service)
 - [FAQ](./FAQ)
 
 ## 🆘 Questions?
